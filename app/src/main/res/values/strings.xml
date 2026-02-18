@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chess</string>
+    <string name="launch">Launch on Glasses</string>
+    <string name="status_prefix">Glasses: </string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="unsupported_android_version">Android 15+ required for AI glasses</string>
+    <string name="close">Close</string>
+    <string name="display_category_xr_projected">xr_projected</string>
+</resources>
